@@ -43,20 +43,39 @@ const Projects = () => (
                   Read case study
                   <FaArrowRight aria-hidden="true" />
                 </a>
-                <a
-                  className="text-link"
-                  href={project.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  data-analytics-event="outbound_click"
-                  data-analytics-client={project.name}
-                  data-analytics-label="View live site"
-                  data-analytics-location="homepage project card"
-                >
-                  View live site
-                  <FaArrowUpRightFromSquare aria-hidden="true" />
-                  <span className="sr-only"> (opens in a new tab)</span>
-                </a>
+                {project.links?.live?.url && (
+                  <a
+                    className="text-link"
+                    href={project.links.live.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-analytics-event="outbound_click"
+                    data-analytics-client={project.name}
+                    data-analytics-label="View live site"
+                    data-analytics-location="homepage project card"
+                  >
+                    View live site
+                    <FaArrowUpRightFromSquare aria-hidden="true" />
+                    <span className="sr-only"> (opens in a new tab)</span>
+                  </a>
+                )}
+
+                {project.links?.demo?.url && (
+                  <a
+                    className="text-link"
+                    href={project.links.demo.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-analytics-event="outbound_click"
+                    data-analytics-client={project.name}
+                    data-analytics-label="View demonstration"
+                    data-analytics-location="homepage project card"
+                  >
+                    View demonstration
+                    <FaArrowUpRightFromSquare aria-hidden="true" />
+                    <span className="sr-only"> (opens in a new tab)</span>
+                  </a>
+                )}
               </div>
             </div>
           </article>

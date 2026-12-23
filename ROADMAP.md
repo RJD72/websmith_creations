@@ -13,8 +13,8 @@ The existing brand identity and multi-page React/Vite architecture remain the fo
 | 1 | Repository architecture audit | Complete |
 | 2 | Development environment and baseline verification | Complete |
 | 2A | Dependency remediation | Complete |
-| 3 | Portfolio data architecture | Next |
-| 4 | Automated page and sitemap generation | Planned |
+| 3 | Portfolio data architecture | Complete |
+| 4 | Automated page and sitemap generation | Next |
 | 5 | Reusable portfolio components | Planned |
 | 6 | Case study visual design | Planned |
 | 7 | Neutel Plasma Fab integration | Planned |
@@ -27,7 +27,9 @@ The existing brand identity and multi-page React/Vite architecture remain the fo
 
 ## Future phase
 
-ARTIS Soccer Academy integration is deferred and is subject to client authorization. Do not publish ARTIS branding, screenshots, case studies, or demonstration links without that authorization.
+ARTIS Soccer Academy integration is deferred until a future development phase. Client authorization has been received. The original production website has been removed from Hostinger.
+
+The project will be presented as an archived full-stack application.
 
 ## Portfolio requirements
 
@@ -54,4 +56,3 @@ The completed portfolio system should support:
 - Optimized performance.
 - Proper 404 handling.
 - Straightforward addition of future projects, including websites, e-commerce sites, custom applications, and mobile applications.
-

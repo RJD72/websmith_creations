@@ -46,20 +46,39 @@ const CaseStudyPage = ({ caseStudy }) => (
           <div>
             <p className="case-study-lead">{caseStudy.overview}</p>
             <p>{caseStudy.result}</p>
-            <a
-              className="button button--secondary"
-              href={caseStudy.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              data-analytics-event="outbound_click"
-              data-analytics-client={caseStudy.name}
-              data-analytics-label="View live website"
-              data-analytics-location="case study overview"
-            >
-              View live website
-              <FaArrowUpRightFromSquare aria-hidden="true" />
-              <span className="sr-only"> (opens in a new tab)</span>
-            </a>
+            {caseStudy.links?.live?.url && (
+              <a
+                className="button button--secondary"
+                href={caseStudy.links.live.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-analytics-event="outbound_click"
+                data-analytics-client={caseStudy.name}
+                data-analytics-label="View live website"
+                data-analytics-location="case study overview"
+              >
+                View live website
+                <FaArrowUpRightFromSquare aria-hidden="true" />
+                <span className="sr-only"> (opens in a new tab)</span>
+              </a>
+            )}
+
+            {caseStudy.links?.demo?.url && (
+              <a
+                className="button button--secondary"
+                href={caseStudy.links.demo.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-analytics-event="outbound_click"
+                data-analytics-client={caseStudy.name}
+                data-analytics-label="View demonstration"
+                data-analytics-location="case study overview"
+              >
+                View demonstration
+                <FaArrowUpRightFromSquare aria-hidden="true" />
+                <span className="sr-only"> (opens in a new tab)</span>
+              </a>
+            )}
           </div>
         </div>
       </section>
@@ -110,7 +129,9 @@ const CaseStudyPage = ({ caseStudy }) => (
         <div className="container case-study-features">
           <div>
             <p className="eyebrow">Key features</p>
-            <h2 id="project-features-title">What the finished site includes.</h2>
+            <h2 id="project-features-title">
+              What the finished site includes.
+            </h2>
           </div>
           <ul>
             {caseStudy.features.map((feature) => (
@@ -154,7 +175,10 @@ const CaseStudyPage = ({ caseStudy }) => (
 
       <RelatedCaseStudies currentSlug={caseStudy.slug} />
 
-      <section className="section case-study-cta" aria-labelledby="case-cta-title">
+      <section
+        className="section case-study-cta"
+        aria-labelledby="case-cta-title"
+      >
         <div className="container case-study-cta__inner">
           <div>
             <p className="eyebrow">Your project</p>

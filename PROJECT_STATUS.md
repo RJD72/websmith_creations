@@ -35,9 +35,9 @@ The five verified HTML entries are the homepage, the Huron County service page, 
 
 ## Deferred project
 
-- ARTIS Soccer Academy
+ARTIS Soccer Academy integration is deferred until a future development phase. Client authorization has been received. The original production website has been removed from Hostinger.
 
-Do not publish ARTIS branding, screenshots, case studies, or demonstration links without client authorization.
+The project will be presented as an archived full-stack application.
 
 ## Deferred technical debt
 
@@ -62,4 +62,27 @@ Preserve the existing case study URLs:
 - `/case-studies/timeless-rustic-acres/`
 - `/case-studies/dp-music-therapy/`
 
-Phase 3 has not yet been implemented.
+## Phase 3 — Completed portfolio data architecture
+
+- Portfolio data separated from general site content.
+- Centralized project records established.
+- Publication and availability metadata introduced.
+- Reusable project selectors implemented.
+- Internal case study URLs derived from project slugs.
+- Conditional live and demonstration links implemented.
+- Structured project media established.
+- Node.js-compatible project data verified.
+- Existing branding and case study URLs preserved.
+- No new dependencies introduced.
+- Existing compatibility exports retained.
+- Build-time draft exclusion deferred to Phase 4.
+
+## Next development task
+
+### Phase 4 — Automated Page and Sitemap Generation
+
+Generate case study HTML entry files, project-specific SEO metadata, Vite build inputs and XML sitemap entries from the centralized portfolio data.
+
+Preserve the existing multi-page architecture and all existing public URLs.
+
+Neutel Plasma Fab remains the first new case study. ARTIS Soccer Academy remains deferred.
