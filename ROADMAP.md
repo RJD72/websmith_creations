@@ -14,8 +14,8 @@ The existing brand identity and multi-page React/Vite architecture remain the fo
 | 2 | Development environment and baseline verification | Complete |
 | 2A | Dependency remediation | Complete |
 | 3 | Portfolio data architecture | Complete |
-| 4 | Automated page and sitemap generation | Next |
-| 5 | Reusable portfolio components | Planned |
+| 4 | Automated page and sitemap generation | Complete |
+| 5 | Reusable portfolio components | Next |
 | 6 | Case study visual design | Planned |
 | 7 | Neutel Plasma Fab integration | Planned |
 | 8 | Existing portfolio project migration | Planned |

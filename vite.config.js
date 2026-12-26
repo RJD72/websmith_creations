@@ -2,19 +2,31 @@ import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 import { fileURLToPath } from "node:url";
+import { join } from "node:path";
+import { projects } from "./src/data/portfolio/projects.js";
 
 const projectRoot = fileURLToPath(new URL(".", import.meta.url));
 
+const caseStudyInputs = Object.fromEntries(
+  projects.map((project) => [
+    `case-study-${project.slug}`,
+    join(projectRoot, "case-studies", project.slug, "index.html"),
+  ]),
+);
+
 export default defineConfig({
   plugins: [react(), tailwindcss()],
+
   build: {
     rollupOptions: {
       input: {
-        home: `${projectRoot}index.html`,
-        huronBjj: `${projectRoot}case-studies/huron-bjj/index.html`,
-        timelessRusticAcres: `${projectRoot}case-studies/timeless-rustic-acres/index.html`,
-        dpMusicTherapy: `${projectRoot}case-studies/dp-music-therapy/index.html`,
-        webDesignHuronCounty: `${projectRoot}web-design-huron-county/index.html`,
+        home: join(projectRoot, "index.html"),
+        webDesignHuronCounty: join(
+          projectRoot,
+          "web-design-huron-county",
+          "index.html",
+        ),
+        ...caseStudyInputs,
       },
     },
   },

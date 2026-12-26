@@ -86,3 +86,37 @@ Generate case study HTML entry files, project-specific SEO metadata, Vite build 
 Preserve the existing multi-page architecture and all existing public URLs.
 
 Neutel Plasma Fab remains the first new case study. ARTIS Soccer Academy remains deferred.
+
+## Current Development Status
+
+- Phase 1 — Repository Architecture Audit: Complete
+- Phase 2 — Development Environment and Dependency Remediation: Complete
+- Phase 3 — Portfolio Data Architecture: Complete
+- Phase 4 — Automated Page and Sitemap Generation: Complete
+
+## Current Portfolio Architecture
+
+- Master portfolio records are maintained in `scripts/portfolio/projectRecords.js`.
+- Published project data is generated at build time.
+- Unpublished project records and associated testimonials are excluded from the generated portfolio module.
+- Case study HTML pages are generated automatically.
+- Obsolete generated case study pages are removed safely.
+- Vite dynamically registers published case study pages.
+- The XML sitemap is generated automatically.
+- Project-specific SEO metadata is generated from portfolio data.
+- Portfolio generation runs before development and production builds.
+- Existing case study URLs have been preserved.
+
+## Next Development Phase
+
+Phase 5 — Reusable Portfolio Components.
+
+## Future Technical Improvements
+
+- Automated portfolio data validation.
+- Validation of testimonial project associations.
+- Automated testing of publishing behaviour.
+- Project-specific social sharing images.
+- Proper 404 handling.
+- Image optimization.
+- Review ESLint support lifecycle.

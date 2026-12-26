@@ -4,7 +4,10 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "generate:portfolio": "node scripts/portfolio/generateProjectData.js && node scripts/portfolio/generatePages.js && node scripts/portfolio/generateSitemap.js",
+    "predev": "npm run generate:portfolio",
     "dev": "vite",
+    "prebuild": "npm run generate:portfolio",
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview"

@@ -1,0 +1,235 @@
+import {
+  getPublishedProjects,
+  getCaseStudyPath,
+} from "../../src/data/portfolio/projectSelectors.js";
+
+export const testimonials = [
+  {
+    projectId: "huron-bjj",
+    quote:
+      "WebSmith Creations is top of the line! Rob created our website and we couldn't be happier!",
+    name: "Sarah Garrity",
+    title: "Co-owner of Huron BJJ",
+  },
+  {
+    projectId: "huron-bjj",
+    quote:
+      "Big shoutout to @rob.deer, our blue belt and the mastermind behind the design. As a Jiu-Jitsu practitioner himself, Rob understands the energy, culture, and community of our gym, allowing him to perfectly capture our vibe on the site. If you need a professional website that truly reflects your brand, reach out to him on Facebook at WebSmith Creations!",
+    name: "Shaun Garrity",
+    title: "Co-owner of Huron BJJ",
+  },
+  {
+    projectId: "timeless-rustic-acres",
+    quote:
+      "Rob from Websmith Creations completely exceeded our expectations with our new website! We wanted a site that captured the charm and warmth of our King Charles Cavalier puppies, and Rob delivered exactly that. The design is beautiful, easy to navigate, and truly reflects the heart of our breeding program. What really stood out was Rob’s patience—he took the time to walk us through every step, even though we’re not tech-savvy. If you need a website that works as hard as you do, Rob is the best in the business!",
+    name: "Mike & Angie",
+    title: "Owners of Timeless Rustic Acres",
+  },
+];
+
+const projectRecords = [
+  {
+    id: "huron-bjj",
+    name: "Huron BJJ",
+    slug: "huron-bjj",
+    order: 10,
+    publicationStatus: "published",
+    availabilityStatus: "live",
+    category: "business-website",
+    type: "Martial arts academy",
+    links: {
+      live: {
+        url: "https://huronbjj.com/",
+      },
+      demo: null,
+    },
+    media: {
+      card: {
+        src: "/images/projects/huron-bjj/card.png",
+        alt: "Huron BJJ website shown on desktop and mobile screens",
+        width: 1896,
+        height: 974,
+      },
+      desktop: null,
+      mobile: null,
+      gallery: [],
+      social: null,
+    },
+    description:
+      "A responsive local-business website that helps prospective members understand the academy, explore its programs and find the right next step.",
+    features: [
+      "Clear program and schedule information",
+      "Prominent free-class and sign-up actions",
+      "Gymdesk sign-up integration",
+    ],
+    technologies: ["HTML5", "CSS3", "Bootstrap 5", "JavaScript"],
+    seo: {
+      title: "Huron BJJ Website Case Study",
+      description:
+        "See how WebSmith Creations organized programs, schedules, free-class actions and Gymdesk sign-up pathways for Huron BJJ in Goderich, Ontario.",
+      socialDescription:
+        "A responsive martial arts academy website with clear programs, schedules and sign-up actions",
+      structuredDataDescription:
+        "A case study about the responsive website WebSmith Creations built for Huron BJJ.",
+    },
+    caseStudy: {
+      headline: "A clear, action-focused website for Huron BJJ.",
+      overview:
+        "Huron BJJ is a martial arts academy in Goderich, Ontario, offering programs for children, teens and adults. Its responsive website gives prospective members a straightforward way to learn about the academy and choose a next step.",
+      needsIntro:
+        "The website needed to organize a growing range of information without making first-time visitors work to find the essentials.",
+      needs: [
+        "Explain the academy’s programs for different ages and interests",
+        "Make schedules and practical class information easy to find",
+        "Keep free-class and membership actions visible throughout the journey",
+        "Connect sign-up activity with the academy’s Gymdesk system",
+      ],
+      approach: [
+        "The content was organized around the questions a prospective member is most likely to ask: which program fits, when classes run and how to get started.",
+        "Responsive layouts, clear calls to action and focused program pages keep those answers usable from a phone or a larger screen. Gymdesk links connect interested visitors directly with the academy’s existing sign-up workflow.",
+      ],
+      result:
+        "The delivered site brings programs, schedules, free-class information and membership actions into one consistent experience that reflects the academy’s community.",
+      testimonial: testimonials[0],
+    },
+  },
+  {
+    id: "timeless-rustic-acres",
+    name: "Timeless Rustic Acres",
+    slug: "timeless-rustic-acres",
+    order: 20,
+    publicationStatus: "published",
+    availabilityStatus: "live",
+    category: "business-website",
+    type: "Cavalier King Charles Spaniel breeder",
+    links: {
+      live: {
+        url: "https://timelessrusticacres.com/",
+      },
+      demo: null,
+    },
+    media: {
+      card: {
+        src: "/images/projects/timeless-rustic-acres/card.png",
+        alt: "Timeless Rustic Acres website shown on desktop and mobile screens",
+        width: 1895,
+        height: 965,
+      },
+      desktop: null,
+      mobile: null,
+      gallery: [],
+      social: null,
+    },
+    description:
+      "A warm, easy-to-navigate website that introduces the breeding program and gives prospective families a clear way to view puppies and get in touch.",
+    features: [
+      "Puppy profiles and image gallery",
+      "Simple, responsive navigation",
+      "Straightforward contact experience",
+    ],
+    technologies: ["React", "Vite", "React Router", "Tailwind CSS"],
+    seo: {
+      title: "Timeless Rustic Acres Website Case Study",
+      description:
+        "Explore the responsive Timeless Rustic Acres website, with welcoming puppy information, galleries, simple navigation and a clear contact experience.",
+      socialDescription:
+        "A warm, responsive breeder website with puppy profiles, galleries and straightforward contact.",
+      structuredDataDescription:
+        "A case study about the responsive website WebSmith Creations built for Timeless Rustic Acres.",
+    },
+    caseStudy: {
+      headline: "A warm, easy-to-explore website for Timeless Rustic Acres.",
+      overview:
+        "Timeless Rustic Acres raises Cavalier King Charles Spaniels. Its website gives prospective families a welcoming place to learn about the breeding program, view puppies and make contact.",
+      needsIntro:
+        "The website needed to balance visual warmth with simple navigation and practical information for prospective puppy owners.",
+      needs: [
+        "Introduce the breeding program clearly and personally",
+        "Present puppy information and photography in an inviting gallery",
+        "Keep navigation comfortable across mobile and desktop screens",
+        "Provide a direct, uncomplicated way to ask questions",
+      ],
+      approach: [
+        "The design uses the client’s imagery and a warm visual tone to keep the puppies and breeding program at the centre of the experience.",
+        "Reusable React pages and responsive navigation organize profiles, galleries and contact information without overcomplicating the path through the site.",
+      ],
+      result:
+        "The delivered site gives the breeding program a professional online home with clear puppy information, accessible navigation and a simple contact experience.",
+      testimonial: testimonials[2],
+    },
+  },
+  {
+    id: "dp-music-therapy",
+    name: "DP Music Therapy",
+    slug: "dp-music-therapy",
+    order: 30,
+    publicationStatus: "published",
+    availabilityStatus: "live",
+    category: "business-website",
+    type: "Music therapy practice",
+    links: {
+      live: {
+        url: "https://dpmusictherapy.com/",
+      },
+      demo: null,
+    },
+    media: {
+      card: {
+        src: "/images/projects/dp-music-therapy/card.png",
+        alt: "DP Music Therapy website shown on desktop and mobile screens",
+        width: 1902,
+        height: 947,
+      },
+      desktop: null,
+      mobile: null,
+      gallery: [],
+      social: null,
+    },
+    description:
+      "A calm, reassuring website that makes therapy services easier to understand and gives families, individuals and facilities a clear route to connect.",
+    features: [
+      "Clearly organized service information",
+      "Responsive, accessible page structure",
+      "Direct contact pathways",
+    ],
+    technologies: ["Responsive design", "HTML5", "Tailwind CSS", "JavaScript"],
+    seo: {
+      title: "DP Music Therapy Website Case Study",
+      description:
+        "See the accessible, responsive DP Music Therapy website, designed to organize service information and create clear pathways to contact.",
+      socialDescription:
+        "A calm, responsive music therapy website with understandable services and clear contact pathways.",
+      structuredDataDescription:
+        "A case study about the responsive website WebSmith Creations built for DP Music Therapy.",
+    },
+    caseStudy: {
+      headline: "A calm, accessible website for DP Music Therapy.",
+      overview:
+        "DP Music Therapy provides music therapy, adapted lessons, recreation classes and related services. The website presents those options in a reassuring, understandable structure.",
+      needsIntro:
+        "The website needed to help individuals, families and facilities understand a varied service offering and find the right contact pathway.",
+      needs: [
+        "Explain music therapy and related programs in plain language",
+        "Organize service information for different visitors and settings",
+        "Support comfortable reading and navigation on mobile devices",
+        "Make availability and contact pathways easy to locate",
+      ],
+      approach: [
+        "The page structure separates programs and supporting information into clear, descriptive sections so visitors can scan before reading in depth.",
+        "Responsive layouts, semantic headings and visible contact actions support a calmer experience across screen sizes and input methods.",
+      ],
+      result:
+        "The delivered site gives DP Music Therapy a responsive, reassuring place to explain its services and guide visitors toward contact.",
+      testimonial: null,
+    },
+  },
+];
+
+export const projects = getPublishedProjects(projectRecords).map((project) => ({
+  ...project,
+  internalUrl: getCaseStudyPath(project),
+  image: project.media.card.src,
+  imageAlt: project.media.card.alt,
+  imageWidth: project.media.card.width,
+  imageHeight: project.media.card.height,
+}));
