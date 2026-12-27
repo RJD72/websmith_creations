@@ -120,3 +120,8 @@ Phase 5 — Reusable Portfolio Components.
 - Proper 404 handling.
 - Image optimization.
 - Review ESLint support lifecycle.
+
+- Multiple testimonials supported per project.
+- Testimonials associated with projects using stable project IDs.
+- Automatic testimonial filtering for unpublished projects.
+- Removed hardcoded testimonial array references.

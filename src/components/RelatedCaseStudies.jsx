@@ -1,15 +1,21 @@
 import { projects } from "../data/siteContent";
+import { getRelatedProjects } from "../data/portfolio/projectSelectors";
 
 const RelatedCaseStudies = ({
   currentSlug,
   title = "Explore more client work",
 }) => {
-  const relatedProjects = projects.filter(
-    (project) => project.slug !== currentSlug
-  );
+  const relatedProjects = getRelatedProjects(projects, currentSlug);
+
+  if (!relatedProjects.length) {
+    return null;
+  }
 
   return (
-    <section className="section related-work" aria-labelledby="related-work-title">
+    <section
+      className="section related-work"
+      aria-labelledby="related-work-title"
+    >
       <div className="container">
         <p className="eyebrow">More client work</p>
         <h2 id="related-work-title">{title}</h2>

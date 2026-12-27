@@ -1,4 +1,15 @@
-const ProjectVisual = ({ project, loading = "lazy", className = "" }) => {
+const ProjectVisual = ({
+  project,
+  mediaType = "card",
+  loading = "lazy",
+  className = "",
+}) => {
+  const image = project.media?.[mediaType];
+
+  if (!image?.src) {
+    return null;
+  }
+
   const previewUrl = project.links?.live?.url ?? project.links?.demo?.url;
 
   const displayUrl = previewUrl
@@ -15,10 +26,10 @@ const ProjectVisual = ({ project, loading = "lazy", className = "" }) => {
       </div>
 
       <img
-        src={project.image}
-        alt={project.imageAlt}
-        width={project.imageWidth}
-        height={project.imageHeight}
+        src={image.src}
+        alt={image.alt}
+        width={image.width}
+        height={image.height}
         loading={loading}
       />
     </div>

@@ -25,6 +25,13 @@ export const testimonials = [
     name: "Mike & Angie",
     title: "Owners of Timeless Rustic Acres",
   },
+  {
+    projectId: "dp-music-therapy",
+    quote:
+      "Rob was easy to work with and designed a beautiful website for my business! He made changes quickly when asked and made the process so easy",
+    name: "Dana Prouse",
+    title: "Owner of DP Music Therapy",
+  },
 ];
 
 const projectRecords = [
@@ -90,7 +97,6 @@ const projectRecords = [
       ],
       result:
         "The delivered site brings programs, schedules, free-class information and membership actions into one consistent experience that reflects the academy’s community.",
-      testimonial: testimonials[0],
     },
   },
   {
@@ -155,7 +161,6 @@ const projectRecords = [
       ],
       result:
         "The delivered site gives the breeding program a professional online home with clear puppy information, accessible navigation and a simple contact experience.",
-      testimonial: testimonials[2],
     },
   },
   {
@@ -220,7 +225,6 @@ const projectRecords = [
       ],
       result:
         "The delivered site gives DP Music Therapy a responsive, reassuring place to explain its services and guide visitors toward contact.",
-      testimonial: null,
     },
   },
 ];

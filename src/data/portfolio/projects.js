@@ -1,7 +1,6 @@
-import { projects } from "./publishedProjects.js";
+import { projects, testimonials } from "./publishedProjects.js";
 
-export { projects };
-export { testimonials } from "./publishedProjects.js";
+export { projects, testimonials };
 
 export const caseStudies = Object.fromEntries(
   projects.map((project) => [
@@ -9,6 +8,9 @@ export const caseStudies = Object.fromEntries(
     {
       ...project,
       ...project.caseStudy,
+      testimonials: testimonials.filter(
+        (testimonial) => testimonial.projectId === project.id,
+      ),
     },
   ]),
 );

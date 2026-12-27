@@ -1,7 +1,9 @@
-import { FaArrowUpRightFromSquare } from "react-icons/fa6";
 import ProjectVisual from "./ProjectVisual";
 import RelatedCaseStudies from "./RelatedCaseStudies";
 import SiteLayout from "./SiteLayout";
+import ProjectExternalLinks from "./ProjectExternalLinks";
+import TechnologyList from "./TechnologyList";
+import ProjectNavigation from "./ProjectNavigation";
 
 const CaseStudyPage = ({ caseStudy }) => (
   <SiteLayout>
@@ -29,6 +31,7 @@ const CaseStudyPage = ({ caseStudy }) => (
       <div className="container case-study-visual">
         <ProjectVisual
           project={caseStudy}
+          mediaType={caseStudy.media?.desktop?.src ? "desktop" : "card"}
           loading="eager"
           className="browser-frame--large"
         />
@@ -46,39 +49,13 @@ const CaseStudyPage = ({ caseStudy }) => (
           <div>
             <p className="case-study-lead">{caseStudy.overview}</p>
             <p>{caseStudy.result}</p>
-            {caseStudy.links?.live?.url && (
-              <a
-                className="button button--secondary"
-                href={caseStudy.links.live.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                data-analytics-event="outbound_click"
-                data-analytics-client={caseStudy.name}
-                data-analytics-label="View live website"
-                data-analytics-location="case study overview"
-              >
-                View live website
-                <FaArrowUpRightFromSquare aria-hidden="true" />
-                <span className="sr-only"> (opens in a new tab)</span>
-              </a>
-            )}
 
-            {caseStudy.links?.demo?.url && (
-              <a
-                className="button button--secondary"
-                href={caseStudy.links.demo.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                data-analytics-event="outbound_click"
-                data-analytics-client={caseStudy.name}
-                data-analytics-label="View demonstration"
-                data-analytics-location="case study overview"
-              >
-                View demonstration
-                <FaArrowUpRightFromSquare aria-hidden="true" />
-                <span className="sr-only"> (opens in a new tab)</span>
-              </a>
-            )}
+            <ProjectExternalLinks
+              project={caseStudy}
+              className="button button--secondary"
+              analyticsLocation="case study overview"
+              liveLabel="View live website"
+            />
           </div>
         </div>
       </section>
@@ -138,42 +115,59 @@ const CaseStudyPage = ({ caseStudy }) => (
               <li key={feature}>{feature}</li>
             ))}
           </ul>
-          <div>
-            <h3>Technology</h3>
-            <div
-              className="tag-list tag-list--dark"
-              aria-label={`${caseStudy.name} technologies`}
-            >
-              {caseStudy.technologies.map((technology) => (
-                <span key={technology}>{technology}</span>
-              ))}
-            </div>
+
+          <div
+            className="tag-list tag-list--dark"
+            aria-label={`${caseStudy.name} technologies`}
+          >
+            {caseStudy.technologies?.length > 0 && (
+              <div>
+                <h3>Technology</h3>
+
+                <TechnologyList
+                  project={caseStudy}
+                  className="tag-list tag-list--dark"
+                />
+              </div>
+            )}
           </div>
         </div>
       </section>
 
-      {caseStudy.testimonial ? (
+      {caseStudy.testimonials?.length > 0 && (
         <section
           className="section case-study-testimonial"
           aria-labelledby="client-feedback-title"
         >
           <div className="container">
             <p className="eyebrow">Client feedback</p>
+
             <h2 id="client-feedback-title">In the client’s words.</h2>
-            <figure className="testimonial-card testimonial-card--featured">
-              <blockquote>
-                <p>“{caseStudy.testimonial.quote}”</p>
-              </blockquote>
-              <figcaption>
-                <strong>{caseStudy.testimonial.name}</strong>
-                <span>{caseStudy.testimonial.title}</span>
-              </figcaption>
-            </figure>
+
+            <div className="grid gap-4">
+              {caseStudy.testimonials.map((testimonial) => (
+                <figure
+                  key={testimonial.name}
+                  className="testimonial-card testimonial-card--featured"
+                >
+                  <blockquote>
+                    <p>“{testimonial.quote}”</p>
+                  </blockquote>
+
+                  <figcaption>
+                    <strong>{testimonial.name}</strong>
+                    <span>{testimonial.title}</span>
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
           </div>
         </section>
-      ) : null}
+      )}
 
       <RelatedCaseStudies currentSlug={caseStudy.slug} />
+
+      <ProjectNavigation currentSlug={caseStudy.slug} />
 
       <section
         className="section case-study-cta"
