@@ -80,6 +80,8 @@ const projectRecords = [
         "A case study about the responsive website WebSmith Creations built for Huron BJJ.",
     },
     caseStudy: {
+      ctaHeadline:
+        "Need a better way to turn interested visitors into customers?",
       headline: "A clear, action-focused website for Huron BJJ.",
       overview:
         "Huron BJJ is a martial arts academy in Goderich, Ontario, offering programs for children, teens and adults. Its responsive website gives prospective members a straightforward way to learn about the academy and choose a next step.",
@@ -97,6 +99,11 @@ const projectRecords = [
       ],
       result:
         "The delivered site brings programs, schedules, free-class information and membership actions into one consistent experience that reflects the academy’s community.",
+      benefits: [
+        "Helps prospective members identify suitable programs and find class schedules.",
+        "Provides a direct pathway to free classes and membership registration.",
+        "Creates a consistent online experience across desktop and mobile devices.",
+      ],
     },
   },
   {
@@ -144,6 +151,7 @@ const projectRecords = [
         "A case study about the responsive website WebSmith Creations built for Timeless Rustic Acres.",
     },
     caseStudy: {
+      ctaHeadline: "Want a website that reflects the quality of your business?",
       headline: "A warm, easy-to-explore website for Timeless Rustic Acres.",
       overview:
         "Timeless Rustic Acres raises Cavalier King Charles Spaniels. Its website gives prospective families a welcoming place to learn about the breeding program, view puppies and make contact.",
@@ -161,6 +169,11 @@ const projectRecords = [
       ],
       result:
         "The delivered site gives the breeding program a professional online home with clear puppy information, accessible navigation and a simple contact experience.",
+      benefits: [
+        "Gives prospective families a professional introduction to the breeding program.",
+        "Makes puppy information and photography easy to explore in one place.",
+        "Provides a straightforward way for interested families to contact the breeders.",
+      ],
     },
   },
   {
@@ -208,6 +221,8 @@ const projectRecords = [
         "A case study about the responsive website WebSmith Creations built for DP Music Therapy.",
     },
     caseStudy: {
+      ctaHeadline:
+        "Need to make your services easier for customers to discover?",
       headline: "A calm, accessible website for DP Music Therapy.",
       overview:
         "DP Music Therapy provides music therapy, adapted lessons, recreation classes and related services. The website presents those options in a reassuring, understandable structure.",
@@ -225,6 +240,11 @@ const projectRecords = [
       ],
       result:
         "The delivered site gives DP Music Therapy a responsive, reassuring place to explain its services and guide visitors toward contact.",
+      benefits: [
+        "Makes therapy services easier to understand for individuals, families and facilities.",
+        "Helps prospective clients identify relevant programs and services.",
+        "Provides clear contact pathways across desktop and mobile devices.",
+      ],
     },
   },
 ];

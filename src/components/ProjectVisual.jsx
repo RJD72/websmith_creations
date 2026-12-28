@@ -10,6 +10,16 @@ const ProjectVisual = ({
     return null;
   }
 
+  const isMobile = mediaType === "mobile";
+
+  const frameClasses = [
+    "browser-frame",
+    isMobile && "browser-frame--mobile",
+    className,
+  ]
+    .filter(Boolean)
+    .join(" ");
+
   const previewUrl = project.links?.live?.url ?? project.links?.demo?.url;
 
   const displayUrl = previewUrl
@@ -17,13 +27,15 @@ const ProjectVisual = ({
     : project.name;
 
   return (
-    <div className={`browser-frame ${className}`.trim()}>
-      <div className="browser-frame__bar" aria-hidden="true">
-        <span />
-        <span />
-        <span />
-        <div>{displayUrl}</div>
-      </div>
+    <div className={frameClasses}>
+      {!isMobile && (
+        <div className="browser-frame__bar" aria-hidden="true">
+          <span />
+          <span />
+          <span />
+          <div>{displayUrl}</div>
+        </div>
+      )}
 
       <img
         src={image.src}
