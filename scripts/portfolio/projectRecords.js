@@ -32,6 +32,13 @@ export const testimonials = [
     name: "Dana Prouse",
     title: "Owner of DP Music Therapy",
   },
+  {
+    projectId: "neutel-precision-fab",
+    quote:
+      "Absolutely fantastic experience with Websmith Creations! They did an amazing job bringing my vision to life. Great communication, professional service, and excellent attention to detail from start to finish. Couldn’t be happier with the results and the quality of work. Highly recommend them to anyone looking for a website! and top-notch service!\n\nWould definitely work with them again!",
+    name: "John Neutel",
+    title: "Owner of Neutel Precision Fab",
+  },
 ];
 
 const projectRecords = [
@@ -245,6 +252,142 @@ const projectRecords = [
         "Helps prospective clients identify relevant programs and services.",
         "Provides clear contact pathways across desktop and mobile devices.",
       ],
+    },
+  },
+  {
+    id: "neutel-precision-fab",
+    name: "Neutel Precision Fab",
+    slug: "neutel-precision-fab",
+    order: 40,
+    publicationStatus: "published",
+    availabilityStatus: "live",
+    category: "e-commerce",
+    type: "Custom metal fabrication and Shopify e-commerce",
+
+    links: {
+      live: {
+        url: "https://npfab.ca/",
+      },
+      demo: null,
+    },
+
+    media: {
+      card: {
+        src: "/images/projects/neutel-precision-fab/desktop.webp",
+        alt: "Neutel Precision Fab Shopify storefront",
+        width: 2880,
+        height: 1800,
+      },
+
+      desktop: {
+        src: "/images/projects/neutel-precision-fab/desktop.webp",
+        alt: "Desktop view of the Neutel Precision Fab website",
+        width: 2880,
+        height: 1800,
+      },
+
+      mobile: {
+        src: "/images/projects/neutel-precision-fab/mobile.webp",
+        alt: "Mobile view of the Neutel Precision Fab website",
+        width: 780,
+        height: 1688,
+      },
+
+      gallery: [
+        {
+          src: "/images/projects/neutel-precision-fab/products.webp",
+          alt: "Neutel Precision Fab online product catalogue",
+          width: 2880,
+          height: 1800,
+          caption:
+            "A centralized online catalogue for fabrication products and accessories.",
+        },
+        {
+          src: "/images/projects/neutel-precision-fab/product-detail.webp",
+          alt: "Neutel Precision Fab Shopify product detail page",
+          width: 2880,
+          height: 1800,
+          caption: "Product information and configurable product options.",
+        },
+        {
+          src: "/images/projects/neutel-precision-fab/fabrication-gallery.webp",
+          alt: "Gallery showcasing completed metal fabrication projects",
+          width: 2880,
+          height: 1800,
+          caption:
+            "A dedicated gallery showcasing the client's fabrication capabilities.",
+        },
+      ],
+
+      social: null,
+    },
+
+    description:
+      "A customized Shopify e-commerce website that transforms a social media-based business presence into a professional online storefront for metal fabrication products and custom work.",
+
+    features: [
+      "Customized Shopify theme and Liquid development",
+      "Product catalogue and configurable product variants",
+      "Online payment and shipping configuration",
+      "Custom fabrication quote pathways",
+      "Responsive storefront and project gallery",
+    ],
+
+    technologies: ["Shopify", "Liquid", "HTML5", "CSS3", "JavaScript"],
+
+    seo: {
+      title: "Neutel Precision Fab Shopify Case Study",
+
+      description:
+        "See how WebSmith Creations helped Neutel Precision Fab launch a customized Shopify store with product variants, online payments and quote requests.",
+
+      socialDescription:
+        "From social media to a professional online storefront. Explore the customized Shopify e-commerce solution developed for Neutel Precision Fab.",
+
+      structuredDataDescription:
+        "A case study about the customized Shopify e-commerce and fabrication website developed by WebSmith Creations for Neutel Precision Fab.",
+    },
+
+    caseStudy: {
+      headline:
+        "Transforming a social media-based business presence into a professional e-commerce and custom fabrication platform.",
+
+      overview:
+        "Neutel Precision Fab is an Ontario-based metal fabrication business specializing in plasma cutting, custom metalwork and shop-built products. Previously relying on social media for its online presence, the business needed a professional website that could showcase its fabrication capabilities, sell products online and provide customers with a direct way to request custom work.",
+
+      needsIntro:
+        "The business needed an independent online presence that could support both traditional e-commerce and custom fabrication inquiries.",
+
+      needs: [
+        "Establish a professional online presence independent of social media",
+        "Create a centralized catalogue for available products",
+        "Support product variants and customer selections",
+        "Configure online payments and shipping",
+        "Showcase completed fabrication projects",
+        "Provide clear pathways for custom fabrication inquiries",
+      ],
+
+      approach: [
+        "WebSmith Creations developed a Shopify e-commerce website using an existing theme customized to reflect the client's industrial brand and business requirements.",
+
+        "Custom Liquid development and JavaScript extended the storefront's presentation and functionality, while product variants, payment processing and shipping settings were configured to support online purchasing.",
+
+        "The website combines e-commerce functionality with service-based content, allowing customers to purchase available products or request a quote for custom fabrication work.",
+      ],
+
+      benefits: [
+        "Provides the business with an independent and professional online presence",
+        "Allows customers to browse products and select available options",
+        "Supports online purchasing and order fulfillment",
+        "Demonstrates fabrication capabilities through completed project imagery",
+        "Accommodates custom work alongside standard product sales",
+        "Provides a consistent experience across desktop and mobile devices",
+      ],
+
+      result:
+        "The completed website provides Neutel Precision Fab with an independent online storefront that combines product sales, custom fabrication inquiries and business promotion in one centralized platform.",
+
+      ctaHeadline: "Ready to turn your business into an online storefront?",
     },
   },
 ];

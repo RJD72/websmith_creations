@@ -17,8 +17,8 @@ The existing brand identity and multi-page React/Vite architecture remain the fo
 | 4 | Automated page and sitemap generation | Complete |
 | 5 | Reusable portfolio components | Completed |
 | 6 | Case study visual design | Completed |
-| 7 | Neutel Plasma Fab integration | Next |
-| 8 | Existing portfolio project migration | Planned |
+| 7 | Neutel Plasma Fab integration | Complete |
+| 8 | Existing portfolio project migration | Next |
 | 9 | Image optimization and SEO | Planned |
 | 10 | Analytics integration for Portfolio V2 interactions | Planned |
 | 11 | Accessibility and responsiveness | Planned |
