@@ -59,14 +59,52 @@ const projectRecords = [
     },
     media: {
       card: {
-        src: "/images/projects/huron-bjj/card.png",
-        alt: "Huron BJJ website shown on desktop and mobile screens",
-        width: 1896,
-        height: 974,
+        src: "/images/projects/huron-bjj/desktop.webp",
+        alt: "Huron BJJ martial arts academy website",
+        width: 2880,
+        height: 1800,
       },
-      desktop: null,
-      mobile: null,
-      gallery: [],
+
+      desktop: {
+        src: "/images/projects/huron-bjj/desktop.webp",
+        alt: "Desktop view of the Huron BJJ homepage",
+        width: 2880,
+        height: 1800,
+      },
+
+      mobile: {
+        src: "/images/projects/huron-bjj/mobile.webp",
+        alt: "Mobile view of the Huron BJJ homepage",
+        width: 780,
+        height: 1688,
+      },
+
+      gallery: [
+        {
+          src: "/images/projects/huron-bjj/adult_program.webp",
+          alt: "Huron BJJ adult martial arts program page",
+          width: 2880,
+          height: 1800,
+          caption:
+            "Dedicated program information helps prospective members explore their training options.",
+        },
+        {
+          src: "/images/projects/huron-bjj/schedule.webp",
+          alt: "Huron BJJ class schedule",
+          width: 1835,
+          height: 970,
+          caption:
+            "Accessible class schedules help members plan their training.",
+        },
+        {
+          src: "/images/projects/huron-bjj/signup.webp",
+          alt: "Huron BJJ membership sign-up experience",
+          width: 2880,
+          height: 1800,
+          caption: "A clear pathway for prospective members to register.",
+        },
+      ],
+
       social: null,
     },
     description:
@@ -130,14 +168,53 @@ const projectRecords = [
     },
     media: {
       card: {
-        src: "/images/projects/timeless-rustic-acres/card.png",
-        alt: "Timeless Rustic Acres website shown on desktop and mobile screens",
-        width: 1895,
-        height: 965,
+        src: "/images/projects/timeless-rustic-acres/desktop.webp",
+        alt: "Timeless Rustic Acres Cavalier King Charles Spaniel breeder website",
+        width: 2880,
+        height: 1800,
       },
-      desktop: null,
-      mobile: null,
-      gallery: [],
+
+      desktop: {
+        src: "/images/projects/timeless-rustic-acres/desktop.webp",
+        alt: "Desktop view of the Timeless Rustic Acres homepage",
+        width: 2880,
+        height: 1800,
+      },
+
+      mobile: {
+        src: "/images/projects/timeless-rustic-acres/mobile.webp",
+        alt: "Mobile view of the Timeless Rustic Acres homepage",
+        width: 780,
+        height: 1688,
+      },
+
+      gallery: [
+        {
+          src: "/images/projects/timeless-rustic-acres/parents.webp",
+          alt: "Timeless Rustic Acres breeding dogs page",
+          width: 2880,
+          height: 1800,
+          caption:
+            "Introduces prospective families to the parent dogs and breeding program.",
+        },
+        {
+          src: "/images/projects/timeless-rustic-acres/puppies.webp",
+          alt: "Timeless Rustic Acres puppy information page",
+          width: 2880,
+          height: 1800,
+          caption:
+            "Puppy information and photography help prospective families explore the breeding program.",
+        },
+        {
+          src: "/images/projects/timeless-rustic-acres/contact.webp",
+          alt: "Timeless Rustic Acres contact page",
+          width: 2880,
+          height: 1800,
+          caption:
+            "A straightforward way for interested families to contact the breeders.",
+        },
+      ],
+
       social: null,
     },
     description:
@@ -200,14 +277,53 @@ const projectRecords = [
     },
     media: {
       card: {
-        src: "/images/projects/dp-music-therapy/card.png",
-        alt: "DP Music Therapy website shown on desktop and mobile screens",
-        width: 1902,
-        height: 947,
+        src: "/images/projects/dp-music-therapy/desktop.webp",
+        alt: "DP Music Therapy professional website",
+        width: 2880,
+        height: 1800,
       },
-      desktop: null,
-      mobile: null,
-      gallery: [],
+
+      desktop: {
+        src: "/images/projects/dp-music-therapy/desktop.webp",
+        alt: "Desktop view of the DP Music Therapy homepage",
+        width: 2880,
+        height: 1800,
+      },
+
+      mobile: {
+        src: "/images/projects/dp-music-therapy/mobile.webp",
+        alt: "Mobile view of the DP Music Therapy homepage",
+        width: 780,
+        height: 1688,
+      },
+
+      gallery: [
+        {
+          src: "/images/projects/dp-music-therapy/about-me.webp",
+          alt: "DP Music Therapy about page introducing Dana Prouse",
+          width: 2880,
+          height: 1800,
+          caption:
+            "Introduces prospective clients to the person behind the practice.",
+        },
+        {
+          src: "/images/projects/dp-music-therapy/programs-services.webp",
+          alt: "DP Music Therapy programs and services page",
+          width: 2880,
+          height: 1800,
+          caption:
+            "Clearly organized programs and service information help visitors understand their options.",
+        },
+        {
+          src: "/images/projects/dp-music-therapy/contact.webp",
+          alt: "DP Music Therapy contact page",
+          width: 2880,
+          height: 1800,
+          caption:
+            "Provides a straightforward contact pathway for prospective clients.",
+        },
+      ],
+
       social: null,
     },
     description:
