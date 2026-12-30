@@ -7,10 +7,10 @@ export const siteMetadata = {
   themeColor: "#f7f3ec",
 
   defaultSocialImage: {
-    src: "/og-preview.png",
+    src: "/og-preview.jpg",
     alt: "WebSmith Creations logo and website design tagline on a dark navy background",
-    width: 1729,
-    height: 910,
+    width: 1200,
+    height: 630,
   },
 };
 

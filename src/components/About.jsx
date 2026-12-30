@@ -1,4 +1,4 @@
-import Avatar from "../assets/avatar2.png";
+import Avatar from "../assets/avatar2.webp";
 import SectionHeading from "./SectionHeading";
 
 const About = () => (
@@ -8,8 +8,8 @@ const About = () => (
         <img
           src={Avatar}
           alt="Rob Deer, independent web and mobile developer"
-          width="1232"
-          height="1318"
+          width="800"
+          height="800"
           loading="lazy"
         />
         <div>

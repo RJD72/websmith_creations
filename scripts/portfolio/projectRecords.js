@@ -59,17 +59,22 @@ const projectRecords = [
     },
     media: {
       card: {
-        src: "/images/projects/huron-bjj/desktop.webp",
-        alt: "Huron BJJ martial arts academy website",
-        width: 2880,
-        height: 1800,
+        src: "/images/projects/huron-bjj/card.webp",
+        alt: "Huron BJJ website displayed on a desktop screen",
+        width: 960,
+        height: 600,
       },
-
       desktop: {
         src: "/images/projects/huron-bjj/desktop.webp",
         alt: "Desktop view of the Huron BJJ homepage",
         width: 2880,
         height: 1800,
+        variants: [
+          {
+            src: "/images/projects/huron-bjj/card.webp",
+            width: 960,
+          },
+        ],
       },
 
       mobile: {
@@ -87,14 +92,23 @@ const projectRecords = [
           height: 1800,
           caption:
             "Dedicated program information helps prospective members explore their training options.",
+          thumbnail: {
+            src: "/images/projects/huron-bjj/adult_program-thumb.webp",
+            width: 960,
+            height: 600,
+          },
         },
         {
           src: "/images/projects/huron-bjj/schedule.webp",
           alt: "Huron BJJ class schedule",
-          width: 1835,
-          height: 970,
-          caption:
-            "Accessible class schedules help members plan their training.",
+          width: 1440,
+          height: 900,
+          caption: "Clear class scheduling information for academy members.",
+          thumbnail: {
+            src: "/images/projects/huron-bjj/schedule-thumb.webp",
+            width: 960,
+            height: 600,
+          },
         },
         {
           src: "/images/projects/huron-bjj/signup.webp",
@@ -105,7 +119,12 @@ const projectRecords = [
         },
       ],
 
-      social: null,
+      social: {
+        src: "/images/projects/huron-bjj/social.jpg",
+        alt: "WebSmith Creations case study featuring the Huron BJJ website",
+        width: 1200,
+        height: 630,
+      },
     },
     description:
       "A responsive local-business website that helps prospective members understand the academy, explore its programs and find the right next step.",
@@ -168,17 +187,22 @@ const projectRecords = [
     },
     media: {
       card: {
-        src: "/images/projects/timeless-rustic-acres/desktop.webp",
-        alt: "Timeless Rustic Acres Cavalier King Charles Spaniel breeder website",
-        width: 2880,
-        height: 1800,
+        src: "/images/projects/timeless-rustic-acres/card.webp",
+        alt: "Timeless Rustic Acres website displayed on a desktop screen",
+        width: 960,
+        height: 600,
       },
-
       desktop: {
         src: "/images/projects/timeless-rustic-acres/desktop.webp",
         alt: "Desktop view of the Timeless Rustic Acres homepage",
         width: 2880,
         height: 1800,
+        variants: [
+          {
+            src: "/images/projects/timeless-rustic-acres/card.webp",
+            width: 960,
+          },
+        ],
       },
 
       mobile: {
@@ -196,14 +220,24 @@ const projectRecords = [
           height: 1800,
           caption:
             "Introduces prospective families to the parent dogs and breeding program.",
+          thumbnail: {
+            src: "/images/projects/timeless-rustic-acres/parents-thumb.webp",
+            width: 960,
+            height: 600,
+          },
         },
         {
           src: "/images/projects/timeless-rustic-acres/puppies.webp",
           alt: "Timeless Rustic Acres puppy information page",
-          width: 2880,
-          height: 1800,
+          width: 1920,
+          height: 1200,
           caption:
             "Puppy information and photography help prospective families explore the breeding program.",
+          thumbnail: {
+            src: "/images/projects/timeless-rustic-acres/puppies-thumb.webp",
+            width: 960,
+            height: 600,
+          },
         },
         {
           src: "/images/projects/timeless-rustic-acres/contact.webp",
@@ -215,7 +249,12 @@ const projectRecords = [
         },
       ],
 
-      social: null,
+      social: {
+        src: "/images/projects/timeless-rustic-acres/social.jpg",
+        alt: "WebSmith Creations case study featuring the Timeless Rustic Acres website",
+        width: 1200,
+        height: 630,
+      },
     },
     description:
       "A warm, easy-to-navigate website that introduces the breeding program and gives prospective families a clear way to view puppies and get in touch.",
@@ -277,10 +316,10 @@ const projectRecords = [
     },
     media: {
       card: {
-        src: "/images/projects/dp-music-therapy/desktop.webp",
-        alt: "DP Music Therapy professional website",
-        width: 2880,
-        height: 1800,
+        src: "/images/projects/dp-music-therapy/card.webp",
+        alt: "DP Music Therapy website displayed on a desktop screen",
+        width: 960,
+        height: 600,
       },
 
       desktop: {
@@ -288,6 +327,12 @@ const projectRecords = [
         alt: "Desktop view of the DP Music Therapy homepage",
         width: 2880,
         height: 1800,
+        variants: [
+          {
+            src: "/images/projects/dp-music-therapy/card.webp",
+            width: 960,
+          },
+        ],
       },
 
       mobile: {
@@ -305,6 +350,11 @@ const projectRecords = [
           height: 1800,
           caption:
             "Introduces prospective clients to the person behind the practice.",
+          thumbnail: {
+            src: "/images/projects/dp-music-therapy/about-me-thumb.webp",
+            width: 960,
+            height: 600,
+          },
         },
         {
           src: "/images/projects/dp-music-therapy/programs-services.webp",
@@ -313,6 +363,11 @@ const projectRecords = [
           height: 1800,
           caption:
             "Clearly organized programs and service information help visitors understand their options.",
+          thumbnail: {
+            src: "/images/projects/dp-music-therapy/programs-services-thumb.webp",
+            width: 960,
+            height: 600,
+          },
         },
         {
           src: "/images/projects/dp-music-therapy/contact.webp",
@@ -321,10 +376,20 @@ const projectRecords = [
           height: 1800,
           caption:
             "Provides a straightforward contact pathway for prospective clients.",
+          thumbnail: {
+            src: "/images/projects/dp-music-therapy/contact-thumb.webp",
+            width: 960,
+            height: 600,
+          },
         },
       ],
 
-      social: null,
+      social: {
+        src: "/images/projects/dp-music-therapy/social.jpg",
+        alt: "WebSmith Creations case study featuring the DP Music Therapy website",
+        width: 1200,
+        height: 630,
+      },
     },
     description:
       "A calm, reassuring website that makes therapy services easier to understand and gives families, individuals and facilities a clear route to connect.",
@@ -389,17 +454,22 @@ const projectRecords = [
 
     media: {
       card: {
-        src: "/images/projects/neutel-precision-fab/desktop.webp",
-        alt: "Neutel Precision Fab Shopify storefront",
-        width: 2880,
-        height: 1800,
+        src: "/images/projects/neutel-precision-fab/card.webp",
+        alt: "Neutel Precision Fab Shopify website displayed on a desktop screen",
+        width: 960,
+        height: 600,
       },
-
       desktop: {
         src: "/images/projects/neutel-precision-fab/desktop.webp",
         alt: "Desktop view of the Neutel Precision Fab website",
         width: 2880,
         height: 1800,
+        variants: [
+          {
+            src: "/images/projects/neutel-precision-fab/card.webp",
+            width: 960,
+          },
+        ],
       },
 
       mobile: {
@@ -417,6 +487,11 @@ const projectRecords = [
           height: 1800,
           caption:
             "A centralized online catalogue for fabrication products and accessories.",
+          thumbnail: {
+            src: "/images/projects/neutel-precision-fab/products-thumb.webp",
+            width: 960,
+            height: 600,
+          },
         },
         {
           src: "/images/projects/neutel-precision-fab/product-detail.webp",
@@ -424,6 +499,11 @@ const projectRecords = [
           width: 2880,
           height: 1800,
           caption: "Product information and configurable product options.",
+          thumbnail: {
+            src: "/images/projects/neutel-precision-fab/product-detail-thumb.webp",
+            width: 960,
+            height: 600,
+          },
         },
         {
           src: "/images/projects/neutel-precision-fab/fabrication-gallery.webp",
@@ -432,10 +512,20 @@ const projectRecords = [
           height: 1800,
           caption:
             "A dedicated gallery showcasing the client's fabrication capabilities.",
+          thumbnail: {
+            src: "/images/projects/neutel-precision-fab/fabrication-gallery-thumb.webp",
+            width: 960,
+            height: 600,
+          },
         },
       ],
 
-      social: null,
+      social: {
+        src: "/images/projects/neutel-precision-fab/social.jpg",
+        alt: "WebSmith Creations case study featuring the Neutel Precision Fab Shopify store",
+        width: 1200,
+        height: 630,
+      },
     },
 
     description:

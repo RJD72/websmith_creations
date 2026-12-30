@@ -2,6 +2,8 @@ const ProjectVisual = ({
   project,
   mediaType = "card",
   loading = "lazy",
+  sizes = "100vw",
+  fetchPriority,
   className = "",
 }) => {
   const image = project.media?.[mediaType];
@@ -11,6 +13,18 @@ const ProjectVisual = ({
   }
 
   const isMobile = mediaType === "mobile";
+
+  const srcSet = image.variants?.length
+    ? [
+        ...image.variants,
+        {
+          src: image.src,
+          width: image.width,
+        },
+      ]
+        .map((variant) => `${variant.src} ${variant.width}w`)
+        .join(", ")
+    : undefined;
 
   const frameClasses = [
     "browser-frame",
@@ -38,11 +52,15 @@ const ProjectVisual = ({
       )}
 
       <img
+        sizes={srcSet ? sizes : undefined}
+        srcSet={srcSet}
         src={image.src}
         alt={image.alt}
         width={image.width}
         height={image.height}
         loading={loading}
+        decoding={loading === "lazy" ? "async" : undefined}
+        fetchPriority={fetchPriority}
       />
     </div>
   );

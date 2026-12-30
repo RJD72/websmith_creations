@@ -1,11 +1,11 @@
 import { FaFacebookF, FaInstagram } from "react-icons/fa";
-import Logo from "../assets/logo.png";
+import Logo from "../assets/logo.webp";
 
 const Footer = () => (
   <footer className="site-footer">
     <div className="container site-footer__top">
       <div className="site-footer__brand">
-        <img src={Logo} alt="" width="500" height="500" />
+        <img src={Logo} alt="" width="256" height="256" />
         <div>
           <strong>WebSmith Creations</strong>
           <span>Thoughtful websites for small businesses in Ontario.</span>

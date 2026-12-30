@@ -30,9 +30,10 @@ export function renderCaseStudyPage(project) {
         "description": project.seo.structuredDataDescription,
         "url": canonicalUrl,
         "isPartOf": {
-          "@type": "WebSite",
-          "name": siteMetadata.name,
-          "url": getAbsoluteUrl("/"),
+          "@id": getAbsoluteUrl("/#website"),
+        },
+        "publisher": {
+          "@id": getAbsoluteUrl("/#organization"),
         },
       },
       {

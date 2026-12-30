@@ -27,14 +27,14 @@
     <meta property="og:url" content="https://websmithcreations.ca/" />
     <meta
       property="og:image"
-      content="https://websmithcreations.ca/og-preview.png"
+      content="https://websmithcreations.ca/og-preview.jpg"
     />
     <meta
       property="og:image:alt"
       content="WebSmith Creations logo and website design tagline on a dark navy background"
     />
-    <meta property="og:image:width" content="1729" />
-    <meta property="og:image:height" content="910" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta
@@ -47,7 +47,7 @@
     />
     <meta
       name="twitter:image"
-      content="https://websmithcreations.ca/og-preview.png"
+      content="https://websmithcreations.ca/og-preview.jpg"
     />
     <meta
       name="twitter:image:alt"
@@ -77,18 +77,37 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "ProfessionalService",
-        "name": "WebSmith Creations",
-        "url": "https://websmithcreations.ca/",
-        "image": "https://websmithcreations.ca/og-preview.png",
-        "description": "Independent Ontario web-development business helping small businesses establish a professional online presence.",
-        "areaServed": {
-          "@type": "AdministrativeArea",
-          "name": "Ontario"
-        },
-        "sameAs": [
-          "https://www.instagram.com/websmithcreations/",
-          "https://www.facebook.com/profile.php?id=61555314021587"
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://websmithcreations.ca/#organization",
+            "name": "WebSmith Creations",
+            "url": "https://websmithcreations.ca/",
+            "image": "https://websmithcreations.ca/og-preview.jpg",
+            "description": "Independent Ontario software development business providing website development, e-commerce solutions, custom web applications and ongoing website support for small businesses.",
+            "areaServed": {
+              "@type": "AdministrativeArea",
+              "name": "Ontario",
+              "containedInPlace": {
+                "@type": "Country",
+                "name": "Canada"
+              }
+            },
+            "sameAs": [
+              "https://www.instagram.com/websmithcreations/",
+              "https://www.facebook.com/profile.php?id=61555314021587"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://websmithcreations.ca/#website",
+            "name": "WebSmith Creations",
+            "url": "https://websmithcreations.ca/",
+            "inLanguage": "en-CA",
+            "publisher": {
+              "@id": "https://websmithcreations.ca/#organization"
+            }
+          }
         ]
       }
     </script>

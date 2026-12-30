@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import Logo from "../assets/logo.png";
+import Logo from "../assets/logo.webp";
 import { navigation } from "../data/siteContent";
 
 const Header = () => {
@@ -18,12 +18,7 @@ const Header = () => {
     <header className="site-header">
       <div className="container site-header__inner">
         <a className="brand" href="/" aria-label="WebSmith Creations home">
-          <img
-            src={Logo}
-            alt="WebSmith Creations"
-            width="500"
-            height="500"
-          />
+          <img src={Logo} alt="WebSmith Creations" width="256" height="256" />
           <span>WebSmith Creations</span>
         </a>
 
@@ -49,7 +44,9 @@ const Header = () => {
           type="button"
           aria-expanded={menuOpen}
           aria-controls="mobile-navigation"
-          aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
+          aria-label={
+            menuOpen ? "Close navigation menu" : "Open navigation menu"
+          }
           onClick={() => setMenuOpen((open) => !open)}
         >
           <span />
