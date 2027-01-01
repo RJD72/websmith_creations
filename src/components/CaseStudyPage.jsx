@@ -37,6 +37,8 @@ const CaseStudyPage = ({ caseStudy }) => (
               data-analytics-event="cta_click"
               data-analytics-label="Discuss your project"
               data-analytics-location="case study hero"
+              data-analytics-client={caseStudy.name}
+              data-analytics-project-slug={caseStudy.slug}
             >
               Discuss your project
             </a>
@@ -171,6 +173,7 @@ const CaseStudyPage = ({ caseStudy }) => (
             data-analytics-label="Discuss your project"
             data-analytics-location="case study closing CTA"
             data-analytics-client={caseStudy.name}
+            data-analytics-project-slug={caseStudy.slug}
           >
             Discuss your project
           </a>

@@ -18,6 +18,7 @@ const ProjectExternalLinks = ({
       label: "View demonstration",
     },
   ];
+
   return (
     <>
       {links
@@ -33,6 +34,8 @@ const ProjectExternalLinks = ({
             data-analytics-client={project.name}
             data-analytics-label={link.label}
             data-analytics-location={analyticsLocation}
+            data-analytics-project-slug={project.slug}
+            data-analytics-link-type={link.id}
           >
             {link.label}
             <FaArrowUpRightFromSquare aria-hidden="true" />

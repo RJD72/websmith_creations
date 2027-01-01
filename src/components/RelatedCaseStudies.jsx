@@ -31,6 +31,8 @@ const RelatedCaseStudies = ({
                 data-analytics-event="case_study_click"
                 data-analytics-label={project.name}
                 data-analytics-location="related work"
+                data-analytics-client={project.name}
+                data-analytics-project-slug={project.slug}
               >
                 Read case study
               </a>

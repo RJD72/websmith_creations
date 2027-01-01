@@ -23,6 +23,8 @@ const ProjectNavigation = ({ currentSlug }) => {
           data-analytics-event="case_study_click"
           data-analytics-label={previous.name}
           data-analytics-location="case study navigation"
+          data-analytics-client={previous.name}
+          data-analytics-project-slug={previous.slug}
         >
           <FaArrowLeft aria-hidden="true" />
 
@@ -41,6 +43,8 @@ const ProjectNavigation = ({ currentSlug }) => {
           data-analytics-event="case_study_click"
           data-analytics-label={next.name}
           data-analytics-location="case study navigation"
+          data-analytics-client={next.name}
+          data-analytics-project-slug={next.slug}
         >
           <span>
             <small>Next project</small>

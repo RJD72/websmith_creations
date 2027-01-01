@@ -15,15 +15,23 @@ const AnalyticsConsent = () => {
 
   useEffect(() => {
     const trackClick = (event) => {
+      if (!(event.target instanceof Element)) {
+        return;
+      }
+
       const element = event.target.closest("[data-analytics-event]");
-      if (!element) return;
+
+      if (!element) {
+        return;
+      }
 
       trackEvent(element.dataset.analyticsEvent, {
-        click_label:
-          element.dataset.analyticsLabel || element.textContent.trim(),
+        click_label: element.dataset.analyticsLabel || undefined,
         click_location: element.dataset.analyticsLocation || "unknown",
         destination_url: element.href || undefined,
         client_name: element.dataset.analyticsClient || undefined,
+        project_slug: element.dataset.analyticsProjectSlug || undefined,
+        link_type: element.dataset.analyticsLinkType || undefined,
       });
     };
 
@@ -39,10 +47,7 @@ const AnalyticsConsent = () => {
   };
 
   return (
-    <aside
-      className="consent-banner"
-      aria-labelledby="analytics-consent-title"
-    >
+    <aside className="consent-banner" aria-labelledby="analytics-consent-title">
       <div>
         <strong id="analytics-consent-title">A quick privacy choice</strong>
         <p>

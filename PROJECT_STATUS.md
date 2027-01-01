@@ -23,8 +23,8 @@ Git history is the authoritative record of committed checkpoints.
 - Phase 7 — Neutel Plasma Fab Integration: Complete
 - Phase 8 — Existing Portfolio Project Migration: Complete
 - Phase 9 — Image Optimization and SEO: Complete
-- Phase 10 — Portfolio Analytics Integration: Next
-- Phase 11 — Accessibility and Responsiveness: Pending
+- Phase 10 — Portfolio Analytics Integration: Complete
+- Phase 11 — Accessibility and Responsiveness: Next
 - Phase 12 — Testing and Quality Assurance: Pending
 - Phase 13 — Production Deployment: Pending
 
@@ -210,24 +210,45 @@ Lighthouse measurements represent local laboratory conditions and do not guarant
 
 ### Phase 10 — Portfolio Analytics Integration
 
-Status: Next
+Completed:
 
-Objectives:
+- Extended the existing Google Analytics 4 integration.
+- Restricted analytics tracking to approved production hostnames.
+- Prevented analytics initialization without granted consent.
+- Prevented duplicate manual page views within a page lifecycle.
+- Added consistent portfolio event parameters.
+- Integrated project identifiers into portfolio interactions.
+- Distinguished live website links from demonstration links.
+- Verified successful contact form submission tracking in code.
+- Configured generate_lead as a GA4 key event.
+- Registered four GA4 event-scoped custom dimensions:
+  - Portfolio Project
+  - Click Location
+  - Click Label
+  - Project Link Type
+- Passed all seven local analytics logic tests.
+- Preserved existing functionality without adding dependencies.
 
-- Review the existing Google Analytics 4 implementation.
-- Preserve existing analytics consent management.
-- Track portfolio card interactions.
-- Track case study navigation.
-- Track live website and demonstration link clicks.
-- Track project-specific contact CTA interactions.
-- Verify successful contact form submission tracking.
-- Prevent duplicate events.
-- Ensure analytics events do not contain personally identifiable information.
-- Evaluate persistent analytics preference controls.
-- Verify events using Google Analytics DebugView.
-- Document event names and associated parameters.
+Pending verification and technical considerations:
 
-No unnecessary analytics dependencies should be introduced.
+- Verify production event delivery after deployment.
+- Verify custom dimension reporting.
+- Review consent withdrawal options during final QA.
+- Review URL parameters for potential personally identifiable data.
+- Confirm analytics performance with consent granted.
+
+### Phase 11 — Accessibility and Responsiveness
+
+- Review outstanding Lighthouse accessibility findings.
+- Review colour contrast.
+- Verify keyboard navigation and visible focus indicators.
+- Review semantic HTML and heading hierarchy.
+- Verify accessible names and screen reader compatibility.
+- Review contact form accessibility.
+- Verify responsive layouts across mobile, tablet and desktop.
+- Check for horizontal overflow.
+- Review reduced-motion preferences.
+- Test on physical mobile devices.
 
 ## Deferred Project
 

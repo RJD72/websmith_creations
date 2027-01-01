@@ -30,6 +30,8 @@ const ProjectCard = ({ project, analyticsLocation = "project card" }) => (
           data-analytics-event="case_study_click"
           data-analytics-label={project.name}
           data-analytics-location={analyticsLocation}
+          data-analytics-client={project.name}
+          data-analytics-project-slug={project.slug}
         >
           Read case study
           <FaArrowRight aria-hidden="true" />
