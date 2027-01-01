@@ -21,6 +21,7 @@
   --ink-soft: #2c374b;
   --slate: #5f6878;
   --copper: #b86424;
+  --copper-button: #aa581f;
   --copper-dark: #8f4518;
   --amber: #dd9224;
   --cream: #f7f3ec;
@@ -238,8 +239,8 @@ section[id] {
 }
 
 .button--primary {
-  background: var(--copper);
-  border-color: var(--copper);
+  background: var(--copper-button);
+  border-color: var(--copper-button);
   color: #fff;
 }
 

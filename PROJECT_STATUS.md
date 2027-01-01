@@ -24,8 +24,8 @@ Git history is the authoritative record of committed checkpoints.
 - Phase 8 — Existing Portfolio Project Migration: Complete
 - Phase 9 — Image Optimization and SEO: Complete
 - Phase 10 — Portfolio Analytics Integration: Complete
-- Phase 11 — Accessibility and Responsiveness: Next
-- Phase 12 — Testing and Quality Assurance: Pending
+- Phase 11 — Accessibility and Responsiveness: Complete
+- Phase 12 — Testing and Quality Assurance: Next
 - Phase 13 — Production Deployment: Pending
 
 ## Current Technology Stack
@@ -239,16 +239,43 @@ Pending verification and technical considerations:
 
 ### Phase 11 — Accessibility and Responsiveness
 
-- Review outstanding Lighthouse accessibility findings.
-- Review colour contrast.
-- Verify keyboard navigation and visible focus indicators.
-- Review semantic HTML and heading hierarchy.
-- Verify accessible names and screen reader compatibility.
-- Review contact form accessibility.
-- Verify responsive layouts across mobile, tablet and desktop.
-- Check for horizontal overflow.
-- Review reduced-motion preferences.
-- Test on physical mobile devices.
+Completed:
+
+- Achieved Lighthouse accessibility scores of 100 across all six published pages.
+- Introduced a dedicated primary button colour token.
+- Improved primary button text contrast from 4.30:1 to 5.09:1.
+- Preserved existing brand colours and case study button styles.
+- Verified keyboard navigation and visible focus indicators.
+- Reviewed semantic HTML and heading hierarchy across all pages.
+- Verified one H1 and one main content landmark per page.
+- Confirmed no skipped heading levels.
+- Completed screen reader compatibility checks.
+- Verified contact form labels, required fields and live feedback.
+- Tested responsive layouts at viewport widths from 320px to 1440px.
+- Verified browser zoom up to 200%.
+- Verified existing reduced-motion support.
+- Completed physical mobile device testing.
+- Added no dependencies.
+
+Limitations:
+
+- Automated accessibility scores and manual spot checks do not constitute formal WCAG compliance certification.
+
+### Phase 12 — Testing and Quality Assurance
+
+- Verify clean dependency installation.
+- Run dependency consistency and security checks.
+- Verify ESLint and production build.
+- Review portfolio data validation and generation scripts.
+- Verify all published routes and internal navigation.
+- Verify image references and external website links.
+- Verify sitemap, canonical URLs and structured data.
+- Review analytics consent and URL data handling.
+- Verify contact form functionality.
+- Review error handling and 404 behaviour.
+- Review browser compatibility.
+- Verify production hosting requirements.
+- Establish final deployment readiness checkpoint.
 
 ## Deferred Project
 
