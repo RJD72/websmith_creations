@@ -1,3 +1,8 @@
-# Default directory index DirectoryIndex index.html # Custom error page
-ErrorDocument 404 /404.html # Preserve the previous social sharing image URL
+# Default directory index
+DirectoryIndex index.html
+
+# Custom error page
+ErrorDocument 404 /404.html
+
+# Preserve the previous social sharing image URL
 RedirectMatch 301 ^/og-preview\.png$ /og-preview.jpg
