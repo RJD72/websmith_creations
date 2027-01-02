@@ -8,9 +8,9 @@
 - Original baseline commit: af8d88e
 - Architecture: React and Vite multi-page application
 - Deployment: Manual upload to Hostinger
-- Production deployment of Portfolio V2: Not performed
-
-Git history is the authoritative record of committed checkpoints.
+- Production deployment of Portfolio V2: Complete
+- Production release date: January 2, 2027
+- Production URL: https://websmithcreations.ca/ Git history is the authoritative record of committed checkpoints.
 
 ## Development Status
 
@@ -25,8 +25,8 @@ Git history is the authoritative record of committed checkpoints.
 - Phase 9 — Image Optimization and SEO: Complete
 - Phase 10 — Portfolio Analytics Integration: Complete
 - Phase 11 — Accessibility and Responsiveness: Complete
-- Phase 12 — Testing and Quality Assurance: Next
-- Phase 13 — Production Deployment: Pending
+- Phase 12 — Testing and Quality Assurance: Complete
+- Phase 13 — Production Deployment: Complete
 
 ## Current Technology Stack
 
@@ -299,16 +299,59 @@ Remaining production verification:
 
 ### Phase 13 — Production Deployment
 
-- Establish final release candidate Git checkpoint.
-- Generate and verify production deployment package.
-- Deploy manually to Hostinger.
-- Preserve existing public URLs.
-- Verify production routes and assets.
-- Verify analytics consent and event tracking.
-- Verify contact form submissions.
-- Verify production accessibility and performance.
-- Submit updated sitemap to Google Search Console.
-- Establish final production release checkpoint.
+Status: Complete
+
+Production release date: January 2, 2027
+
+Completed:
+
+- Established release candidate Git checkpoint b894c1a.
+- Generated a verified 4.64 MB production release archive.
+- Verified all 12 required release files.
+- Recorded the SHA-256 checksum of the release archive.
+- Created a backup of the existing production website.
+- Prepared a staging directory outside the public webroot.
+- Deployed Portfolio V2 manually to Hostinger.
+- Preserved existing public case study URLs.
+- Published the privacy policy page.
+- Implemented custom production 404 error handling.
+- Preserved the legacy social sharing image URL using a permanent 301 redirect.
+- Passed all 15 production HTTP status tests.
+- Confirmed HTTP access to Git repository metadata is blocked.
+- Corrected Apache configuration formatting.
+- Protected .htaccess from Prettier formatting.
+- Synchronized the Apache configuration fix with GitHub at checkpoint a227985.
+- Verified production contact form submissions.
+- Verified production analytics consent controls.
+- Verified all five application-generated GA4 events.
+- Confirmed successful GA4 collection endpoint responses.
+- Completed production Lighthouse spot checks on the homepage and two case study pages.
+- Submitted the updated seven-URL sitemap to Google Search Console.
+
+Production validation:
+
+- HTTP route tests: 15 passed, 0 failed.
+- Portfolio image references: 38 passed, 0 failed during QA.
+- Published portfolio projects: 4.
+- Published testimonials: 5.
+- Indexed sitemap URLs submitted: 7.
+- Reported npm audit vulnerabilities at release: 0.
+
+Ongoing maintenance:
+
+- Monitor Google Search Console indexing and search performance.
+- Monitor GA4 traffic, custom dimension reporting and enquiries.
+- Review and maintain the personal information retention policy.
+- Review dependency updates periodically.
+- Reassess Lighthouse performance following significant changes.
+- Retain secure production backups.
+- Remove obsolete deployment assets when safe to do so.
+
+Deployment method:
+
+- Manual deployment to Hostinger using the verified Vite production build.
+- Automatic GitHub deployment remains disabled.
+- Git history remains the authoritative record of source code and release checkpoints.
 
 ## Deferred Project
 
