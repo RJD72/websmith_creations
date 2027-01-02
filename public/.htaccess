@@ -1,5 +1,3 @@
-<IfModule mod_rewrite.c>
-  RewriteEngine On RewriteBase / RewriteRule ^index\.html$ - [L] RewriteCond
-  %{REQUEST_FILENAME} !-f RewriteCond %{REQUEST_FILENAME} !-d RewriteRule .
-  /index.html [L]
-</IfModule>
+# Default directory index DirectoryIndex index.html # Custom error page
+ErrorDocument 404 /404.html # Preserve the previous social sharing image URL
+RedirectMatch 301 ^/og-preview\.png$ /og-preview.jpg

@@ -1,7 +1,7 @@
 import { FaFacebookF, FaInstagram } from "react-icons/fa";
 import Logo from "../assets/logo.webp";
 
-const Footer = () => (
+const Footer = ({ onOpenAnalyticsPreferences, preferencesButtonRef }) => (
   <footer className="site-footer">
     <div className="container site-footer__top">
       <div className="site-footer__brand">
@@ -41,7 +41,20 @@ const Footer = () => (
       <p>
         © {new Date().getFullYear()} WebSmith Creations. All rights reserved.
       </p>
-      <a href="#top">Back to top ↑</a>
+      <div className="site-footer__actions">
+        <a href="/privacy/">Privacy Policy</a>
+
+        <button
+          ref={preferencesButtonRef}
+          className="footer-preferences"
+          type="button"
+          onClick={onOpenAnalyticsPreferences}
+        >
+          Analytics preferences
+        </button>
+
+        <a href="#top">Back to top ↑</a>
+      </div>{" "}
     </div>
   </footer>
 );

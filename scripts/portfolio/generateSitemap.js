@@ -11,6 +11,7 @@ const pages = [
   "/",
   ...projects.map((project) => project.internalUrl),
   "/web-design-huron-county/",
+  "/privacy/",
 ];
 
 function escapeXml(value) {
@@ -19,7 +20,7 @@ function escapeXml(value) {
     .replaceAll("<", "&lt")
     .replaceAll(">", "&gt")
     .replaceAll('"', "&quot")
-    .replaceAll(";", "&apos");
+    .replaceAll("'", "&apos");
 }
 
 const entries = pages.map(

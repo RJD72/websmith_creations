@@ -940,6 +940,16 @@ section[id] {
 .form-feedback--error {
   color: #a12e24;
 }
+.form-privacy-note {
+  margin: 0;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.form-privacy-note a {
+  color: var(--copper-dark);
+  text-decoration: underline;
+}
 
 .site-footer {
   background: #101726;
@@ -976,6 +986,23 @@ section[id] {
   font-size: 0.78rem;
 }
 
+.site-footer__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.25rem;
+}
+
+.footer-preferences {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
 .footer-nav {
   display: flex;
   flex-wrap: wrap;
@@ -992,6 +1019,34 @@ section[id] {
 .footer-nav a:hover,
 .site-footer__bottom a:hover {
   color: #f1ad66;
+}
+
+/* Privacy policy */
+
+.privacy-content {
+  max-width: 800px;
+}
+
+.privacy-content h2 {
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  font-size: clamp(1.4rem, 3vw, 1.85rem);
+}
+
+.privacy-content p,
+.privacy-content ul {
+  margin-bottom: 1rem;
+}
+
+.privacy-content ul {
+  padding-left: 1.5rem;
+  list-style: disc;
+}
+
+.privacy-content a {
+  color: var(--copper-dark);
+  text-decoration: underline;
+  overflow-wrap: anywhere;
 }
 
 .social-links {

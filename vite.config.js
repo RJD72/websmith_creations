@@ -15,6 +15,8 @@ const caseStudyInputs = Object.fromEntries(
 );
 
 export default defineConfig({
+  appType: "mpa",
+
   plugins: [react(), tailwindcss()],
 
   build: {
@@ -26,6 +28,7 @@ export default defineConfig({
           "web-design-huron-county",
           "index.html",
         ),
+        privacy: join(projectRoot, "privacy", "index.html"),
         ...caseStudyInputs,
       },
     },

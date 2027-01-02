@@ -263,19 +263,52 @@ Limitations:
 
 ### Phase 12 — Testing and Quality Assurance
 
-- Verify clean dependency installation.
-- Run dependency consistency and security checks.
-- Verify ESLint and production build.
-- Review portfolio data validation and generation scripts.
-- Verify all published routes and internal navigation.
-- Verify image references and external website links.
-- Verify sitemap, canonical URLs and structured data.
-- Review analytics consent and URL data handling.
-- Verify contact form functionality.
-- Review error handling and 404 behaviour.
-- Review browser compatibility.
-- Verify production hosting requirements.
-- Establish final deployment readiness checkpoint.
+Completed:
+
+- Verified clean dependency installation using npm ci.
+- Verified dependency consistency.
+- Passed ESLint and production build.
+- Confirmed zero reported npm audit vulnerabilities.
+- Passed all nine portfolio data validation checks.
+- Verified all 38 portfolio image references.
+- Verified SEO metadata, sitemap and structured data.
+- Implemented analytics consent withdrawal.
+- Implemented cross-tab consent synchronization.
+- Passed all seven URL sanitization tests.
+- Configured GA4 data redaction.
+- Established a personal information retention policy.
+- Added a dedicated privacy policy page.
+- Added a privacy policy link to the contact form.
+- Verified contact form functionality and error handling.
+- Configured Vite for multi-page application behaviour.
+- Created a standalone custom 404 page.
+- Updated production server error handling.
+- Added compatibility redirect for the previous social image URL.
+- Prepared a production backup and rollback strategy.
+- Added no dependencies.
+
+Remaining production verification:
+
+- Verify all seven published pages.
+- Verify HTTP 404 status and custom error page.
+- Verify legacy social image redirect.
+- Verify production analytics behaviour and event delivery.
+- Verify live contact form submissions.
+- Remove unnecessary Git repository metadata from the public directory.
+- Verify Search Console sitemap and indexing.
+
+### Phase 13 — Production Deployment
+
+- Establish final release candidate Git checkpoint.
+- Generate and verify production deployment package.
+- Deploy manually to Hostinger.
+- Preserve existing public URLs.
+- Verify production routes and assets.
+- Verify analytics consent and event tracking.
+- Verify contact form submissions.
+- Verify production accessibility and performance.
+- Submit updated sitemap to Google Search Console.
+- Establish final production release checkpoint.
 
 ## Deferred Project
 

@@ -1,17 +1,24 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef } from "react";
 import {
-  getAnalyticsConsent,
-  setAnalyticsConsent,
+  sanitizeAnalyticsUrl,
   trackEvent,
   trackPageView,
 } from "../lib/analytics";
 
-const AnalyticsConsent = () => {
-  const [consent, setConsent] = useState(() => getAnalyticsConsent());
+const AnalyticsConsent = ({ consent, preferencesOpen, onChoose }) => {
+  const declineButtonRef = useRef(null);
 
   useEffect(() => {
-    if (consent === "granted") trackPageView();
+    if (consent === "granted") {
+      trackPageView();
+    }
   }, [consent]);
+
+  useEffect(() => {
+    if (preferencesOpen) {
+      declineButtonRef.current?.focus();
+    }
+  }, [preferencesOpen]);
 
   useEffect(() => {
     const trackClick = (event) => {
@@ -28,7 +35,7 @@ const AnalyticsConsent = () => {
       trackEvent(element.dataset.analyticsEvent, {
         click_label: element.dataset.analyticsLabel || undefined,
         click_location: element.dataset.analyticsLocation || "unknown",
-        destination_url: element.href || undefined,
+        destination_url: sanitizeAnalyticsUrl(element.href),
         client_name: element.dataset.analyticsClient || undefined,
         project_slug: element.dataset.analyticsProjectSlug || undefined,
         link_type: element.dataset.analyticsLinkType || undefined,
@@ -36,15 +43,15 @@ const AnalyticsConsent = () => {
     };
 
     document.addEventListener("click", trackClick);
-    return () => document.removeEventListener("click", trackClick);
+
+    return () => {
+      document.removeEventListener("click", trackClick);
+    };
   }, []);
 
-  if (consent) return null;
-
-  const chooseConsent = (choice) => {
-    setAnalyticsConsent(choice);
-    setConsent(choice);
-  };
+  if (consent && !preferencesOpen) {
+    return null;
+  }
 
   return (
     <aside className="consent-banner" aria-labelledby="analytics-consent-title">
@@ -52,21 +59,25 @@ const AnalyticsConsent = () => {
         <strong id="analytics-consent-title">A quick privacy choice</strong>
         <p>
           WebSmith Creations uses optional analytics to understand which pages
-          are useful. Analytics is off until you choose to allow it.
+          are useful. Analytics is off until you choose to allow it. You can
+          change your preference at any time using the footer.
         </p>
       </div>
+
       <div className="consent-banner__actions">
         <button
+          ref={declineButtonRef}
           className="button button--secondary"
           type="button"
-          onClick={() => chooseConsent("denied")}
+          onClick={() => onChoose("denied")}
         >
           Decline
         </button>
+
         <button
           className="button button--primary"
           type="button"
-          onClick={() => chooseConsent("granted")}
+          onClick={() => onChoose("granted")}
         >
           Allow analytics
         </button>

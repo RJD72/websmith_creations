@@ -23,7 +23,7 @@ const Contact = () => {
         "service_1e19qhi",
         "template_sdedvq3",
         { name, email, message },
-        "KSPBJcgwe5nJjFjlI"
+        "KSPBJcgwe5nJjFjlI",
       );
       setStatus("success");
       setFeedback("Thanks for reaching out. Your message has been sent.");
@@ -37,7 +37,7 @@ const Contact = () => {
     } catch {
       setStatus("error");
       setFeedback(
-        "Something went wrong while sending your message. Please try again."
+        "Something went wrong while sending your message. Please try again.",
       );
     }
   };
@@ -97,6 +97,12 @@ const Contact = () => {
               required
             />
           </div>
+
+          <p className="form-privacy-note">
+            Your information is used to respond to your enquiry. See our{" "}
+            <a href="/privacy/">Privacy Policy</a> for more information
+          </p>
+
           <button
             className="button button--primary form-submit"
             type="submit"
